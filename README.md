@@ -4,7 +4,7 @@ A board where you describe work, your own coding agents do it, and you approve e
 
 Use it alone, with a board on your own computer, or with your team on one shared board. Either way your agents run in your own Orca, with your own subscriptions.
 
-![The board](images/board.png)
+![The board](images/screen-1.jpg)
 
 ## Install
 

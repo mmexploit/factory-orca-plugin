@@ -2,26 +2,38 @@
   "name": "Factory",
   "manifestVersion": 2,
   "id": "factory-board",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "A board where you describe work, your own agents build it, and you approve each step. Alone, or with your team on one board.",
   "license": "MIT",
   "icon": "images/icon.png",
   "cover": {
-    "path": "images/board.png",
-    "alt": "The factory board, with cards from proposed to done"
+    "path": "images/screen-1.jpg",
+    "alt": "The factory board, with cards that wait for each other"
   },
   "screenshots": [
     {
-      "path": "images/board.png",
-      "alt": "The factory board, with cards from proposed to done",
-      "caption": "Agents work on the cards you approve",
-      "theme": "light"
+      "path": "images/screen-1.jpg",
+      "alt": "The graph view, with cards that wait for each other",
+      "caption": "See what waits for what",
+      "theme": "dark"
     },
     {
-      "path": "images/setup.png",
-      "alt": "The setup screen with two projects",
-      "caption": "Choose what your computer works on",
-      "theme": "light"
+      "path": "images/screen-2.jpg",
+      "alt": "The board view, with a proposed card open",
+      "caption": "Approve a card and choose how it is worked on",
+      "theme": "dark"
+    },
+    {
+      "path": "images/screen-3.jpg",
+      "alt": "A card where the agent asked questions and got answers",
+      "caption": "Agents ask when something is unclear",
+      "theme": "dark"
+    },
+    {
+      "path": "images/screen-4.jpg",
+      "alt": "The model picker on a card",
+      "caption": "Pick the agent, model and effort for a card",
+      "theme": "dark"
     }
   ],
   "engines": {
