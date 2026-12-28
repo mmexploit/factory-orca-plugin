@@ -1,0 +1,79 @@
+{
+  "name": "Factory",
+  "manifestVersion": 2,
+  "id": "factory-board",
+  "version": "0.1.0",
+  "description": "A board where you describe work, your own agents build it, and you approve each step. Alone, or with your team on one board.",
+  "license": "MIT",
+  "icon": "images/icon.png",
+  "cover": {
+    "path": "images/board.png",
+    "alt": "The factory board, with cards from proposed to done"
+  },
+  "screenshots": [
+    {
+      "path": "images/board.png",
+      "alt": "The factory board, with cards from proposed to done",
+      "caption": "Agents work on the cards you approve",
+      "theme": "light"
+    },
+    {
+      "path": "images/setup.png",
+      "alt": "The setup screen with two projects",
+      "caption": "Choose what your computer works on",
+      "theme": "light"
+    }
+  ],
+  "engines": {
+    "orca": ">=1.4.259"
+  },
+  "execution": "trusted-worker",
+  "pluginApi": 1,
+  "main": "worker.ts",
+  "capabilities": [
+    {
+      "kind": "workspace:read"
+    },
+    {
+      "kind": "workspace:write"
+    },
+    {
+      "kind": "notifications:show"
+    },
+    {
+      "kind": "storage:own"
+    },
+    {
+      "kind": "secrets:own"
+    }
+  ],
+  "contributes": {
+    "customEditors": [
+      {
+        "id": "board",
+        "title": "Factory",
+        "extensions": [
+          ".factory"
+        ],
+        "entry": "editor/board.html",
+        "frame": "isolated"
+      }
+    ],
+    "commands": [
+      {
+        "id": "open",
+        "title": "Open the factory board"
+      }
+    ],
+    "statusBarItems": [
+      {
+        "id": "open",
+        "text": "Factory",
+        "icon": "layers",
+        "tooltip": "Open the factory board",
+        "command": "open"
+      }
+    ]
+  },
+  "repository": "https://github.com/mmexploit/factory-orca-plugin"
+}
